@@ -36,7 +36,7 @@ My professional goal is to combine my operational logistics experience with data
 - Inventory exception identification
 - Inventory optimization opportunities
 
-### Project 03 - Supplier Performance & Procurement Analytics
+### [Project 03 - Supplier Performance & Procurement Analytics](Project-03-Supplier-Performance/)
 - Procurement spend analysis
 - Supplier delivery performance
 - Lead time, fill rate, and defect rate analysis
