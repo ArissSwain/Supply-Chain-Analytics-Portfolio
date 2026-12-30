@@ -1,5 +1,7 @@
 # Project 04: Bulk Fuel Management & Readiness
+## Dashboard Preview
 
+![Bulk Fuel Management Dashboard](Dashboard04.png)
 ## Project Overview
 
 This project uses Microsoft Power BI to analyze bulk fuel operations, inventory accountability, storage utilization, fuel distribution, quality control, and operational readiness.
