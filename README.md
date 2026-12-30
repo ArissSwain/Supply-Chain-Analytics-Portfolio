@@ -30,7 +30,7 @@ My professional goal is to combine my operational logistics experience with data
 - Distribution center performance
 - Interactive operational reporting
 
-### Project 02 - Inventory Management Dashboard
+### [Project 02 - Inventory Management Dashboard](Project-02-Inventory-Management/)
 - Inventory valuation and stock levels
 - Inventory turnover and stockout analysis
 - Inventory exception identification
