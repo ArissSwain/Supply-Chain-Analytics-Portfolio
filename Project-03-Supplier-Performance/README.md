@@ -1,5 +1,7 @@
 # Project 03: Supplier Performance & Procurement Analytics
+## Dashboard Preview
 
+![Supplier Performance Dashboard](Dashboard03.png)
 ## Project Overview
 
 This project uses Microsoft Power BI to evaluate supplier performance, procurement spending, delivery reliability, lead times, order fulfillment, and product quality.
