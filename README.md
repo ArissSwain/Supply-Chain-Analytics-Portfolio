@@ -9,7 +9,7 @@ I am a U.S. Army veteran with nearly 12 years of military logistics experience, 
 
 I am currently completing my Bachelor of Science in Industrial Technology with a concentration in Distribution and Logistics at East Carolina University, with an anticipated graduation date of May 2027.
 
-My professional goal is to combine my operational logistics experience with data analytics, business intelligence, and enterprise resource planning to support data-driven decision-making and continuous improvement.
+My professional goal is to combine my operational logistics experience with data analytics, business intelligence, and enterprise resource planning to support data driven decision making and continuous improvement.
 
 ## Technical Skills
 
