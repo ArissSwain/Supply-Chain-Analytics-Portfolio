@@ -24,7 +24,7 @@ My professional goal is to combine my operational logistics experience with data
 
 ## Featured Projects
 
-### Project 01 - Logistics Performance Dashboard
+### [Project 01 - Logistics Performance Dashboard](Project-01-Logistics-Performance/)
 - Transportation performance and freight cost analysis
 - Carrier performance and on-time delivery
 - Distribution center performance
