@@ -1,5 +1,7 @@
 # Project 02: Inventory Management Dashboard
+## Dashboard Preview
 
+![Inventory Management Dashboard](Dashboard02.png)
 ## Project Overview
 
 This project uses Microsoft Power BI to analyze inventory levels, inventory valuation, stockout risks, inventory turnover, and inventory exceptions.
