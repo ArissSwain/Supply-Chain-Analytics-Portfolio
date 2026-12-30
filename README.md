@@ -42,7 +42,7 @@ My professional goal is to combine my operational logistics experience with data
 - Lead time, fill rate, and defect rate analysis
 - Supplier performance scorecards
 
-### Project 04 - Bulk Fuel Management & Readiness Dashboard
+### [Project 04 - Bulk Fuel Management & Readiness](Project-04-Bulk-Fuel-Management/)
 - Fuel receipt, issue, and inventory analysis
 - Storage capacity utilization
 - Fuel accountability and reconciliation
