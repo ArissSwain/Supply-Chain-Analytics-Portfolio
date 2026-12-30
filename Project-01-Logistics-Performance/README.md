@@ -1,4 +1,8 @@
 # Project 01: Logistics Performance Dashboard
+## Dashboard Preview
+
+![Logistics Performance Dashboard](Dashboard.png)
+
 
 ## Project Overview
 
